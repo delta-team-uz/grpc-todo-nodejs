@@ -1,0 +1,3 @@
+[submodule "todo_protos"]
+	path = todo_protos
+	url = git@github.com:delta-team-uz/web-todo-proto.git
